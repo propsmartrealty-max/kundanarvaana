@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://kundanarvaana.in/#website",
+      "url": "https://kundanarvaana.in/",
+      "name": "Kundan Arvaana",
+      "description": "Ultra-Luxury 4 & 4.5 BHK Ikigai Residences in Balewadi, Pune West by Kundan Spaces. MahaRERA: PR1260002600277.",
+      "publisher": {
+        "@id": "https://kundanarvaana.in/#developer"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://kundanarvaana.in/#developer",
+      "name": "Kundan Spaces",
+      "alternateName": "Kundan Spaces & Knight West Realty LLP",
+      "url": "https://kundanarvaana.in/",
+      "logo": "https://kundanarvaana.in/assets/kundans/kundan-logo.svg",
+      "foundingDate": "1980",
+      "telephone": "+91-7744009295",
+      "email": "propsmartrealty@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Near Sai Chowk, Balewadi High Street",
+        "addressLocality": "Balewadi, Pune",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411045",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "ApartmentComplex",
+      "@id": "https://kundanarvaana.in/#complex",
+      "name": "Kundan Arvaana",
+      "alternateName": "Arvaana by Kundan Spaces",
+      "description": "India's first Ikigai-inspired ultra-luxury residential landmark in Balewadi, Pune West, offering 66 bespoke 4.5 BHK grand residences and Sky Duplex penthouses across 33 soaring levels.",
+      "url": "https://kundanarvaana.in/",
+      "telephone": "+91-7744009295",
+      "numberOfBedrooms": 4.5,
+      "numberOfAccommodationUnits": 66,
+      "numberOfFloors": 34,
+      "petsAllowed": true,
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.5772,
+        "longitude": 73.7663
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Survey No. 45/1A/1, Near Sai Chowk, Balewadi",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411045",
+        "addressCountry": "IN"
+      },
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Level 34 Sky Infinity Lap Pool",
+          "value": "25-meter temperature-controlled heated rooftop pool"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Dolby Atmos Screening Cinema",
+          "value": "24-seater private screening theater"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Acoustic Glazing",
+          "value": "Acoustic DGU Low-E glass facade with 38 dB noise reduction"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Private Elevator Vestibule",
+          "value": "4 dedicated high-speed elevators with biometric access"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Double-Height Living Pavilion",
+          "value": "22+ ft clear ceiling height living room"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Reserved Parking",
+          "value": "3 covered car parking bays per residence with EV charging"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://kundanarvaana.in/#specs",
+      "name": "Kundan Arvaana Technical & Market Specifications",
+      "description": "Verified structural, area, regulatory, and financial metrics for Kundan Arvaana Balewadi.",
+      "variableMeasured": [
+        "Usable Carpet Area: 2,235 to 4,385 SQ.FT",
+        "Habitable Levels: 33 Levels",
+        "Total Residences: 66 Units",
+        "Units Per Floor: 2 Units",
+        "Ceiling Clear Height: 11.5 FT to 22.0 FT",
+        "MahaRERA Registration: PR1260002600277",
+        "5-Year Appreciation CAGR: 14.2%",
+        "Gross Rental Yield: 4.8% to 5.4%"
+      ]
+    }
+  ]
+}

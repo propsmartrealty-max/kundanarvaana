@@ -69,10 +69,11 @@ export async function onRequest(context) {
   const canonicalCleanPath = pathname === '/' ? '/' : pathname.replace(/\/$/, '');
   const canonicalUrl = `https://kundanarvaana.in${canonicalCleanPath}`;
 
-  // Link rel="canonical" HTTP Header (Recognized by Googlebot, Bingbot, and HTTP clients)
+  // Link rel="canonical" & AI Context HTTP Headers (Recognized by Googlebot, Bingbot, Perplexity & LLMs)
   if (!pathname.startsWith('/assets/')) {
-    newHeaders.set('Link', `<${canonicalUrl}>; rel="canonical"`);
+    newHeaders.set('Link', `<${canonicalUrl}>; rel="canonical", <https://kundanarvaana.in/llms.txt>; rel="ai-context", <https://kundanarvaana.in/ai-context.json>; rel="alternate"; type="application/ld+json"`);
     newHeaders.set('X-Robots-Tag', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    newHeaders.set('X-AI-Context', 'https://kundanarvaana.in/llms.txt');
   }
 
   // Enterprise Security & Anti-Spoofing Headers

@@ -77,9 +77,11 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23CCAA4B'><path d='M12 2L2 22h20L12 2zm0 4.5l6.5 13H5.5L12 6.5z'/></svg>" />
     <link rel="apple-touch-icon" href="https://kundanarvaana.in/assets/kundans/apple-touch-icon.png" />
 
-    <!-- Syndication Feeds & Sitemaps -->
+    <!-- Syndication Feeds, Sitemaps & AI Search Context -->
     <link rel="alternate" type="application/rss+xml" title="Kundan Arvaana RSS 2.0 Feed" href="https://kundanarvaana.in/feed.xml" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="https://kundanarvaana.in/sitemap.xml" />
+    <link rel="help" type="text/markdown" title="LLM & AI Knowledge Base" href="https://kundanarvaana.in/llms.txt" />
+    <link rel="alternate" type="application/ld+json" title="Machine-Readable AI Context" href="https://kundanarvaana.in/ai-context.json" />
 
     <!-- Google Fonts Preconnect & Stylesheet -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,6 +103,28 @@
         "url": "https://kundanarvaana.in/"
       },
       "inLanguage": "en-IN"
+    }
+    </script>
+
+    <!-- JSON-LD 0.1: Speakable WebPage Schema for Google AI Overviews & Gemini -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://kundanarvaana.in/#webpage",
+      "url": "https://kundanarvaana.in/",
+      "name": "Kundan Arvaana Balewadi, Pune | 4 & 4.5 BHK Luxury Residences",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-quick-summary",
+          "#project-definition",
+          "#ai-comparison-table"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://kundanarvaana.in/#website"
+      }
     }
     </script>
 
@@ -383,23 +407,69 @@
         <div style="display: inline-block; padding: 4px 12px; border-radius: 9999px; border: 1px solid rgba(184,147,44,0.4); color: #B8932C; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px;">
           MahaRERA: PR1260002600277 • India's 1st Ikigai Luxury Landmark
         </div>
-        <h1 style="font-size: 36px; line-height: 1.2; font-family: 'Cinzel', serif; color: #F5DE98; font-weight: bold; margin-bottom: 24px;">
-          Kundan Arvaana Balewadi, Pune | Ultra-Luxury 4 &amp; 4.5 BHK Ikigai Residences
-        </h1>
-        <p style="font-size: 16px; line-height: 1.7; color: rgba(232,223,211,0.9); margin-bottom: 32px;">
-          Welcome to Kundan Arvaana by Kundan Spaces. Located near Sai Chowk and Balewadi High Street in West Pune, Kundan Arvaana is an ultra-exclusive collection of only 66 bespoke residences rising across 33 soaring levels. Designed with Japanese Ikigai spatial philosophy, each home features strictly 2 residences per floor, 4 high-speed smart elevators, and 22+ ft double-height living pavilions.
-        </p>
+        <div id="project-definition">
+          <h1 style="font-size: 36px; line-height: 1.2; font-family: 'Cinzel', serif; color: #F5DE98; font-weight: bold; margin-bottom: 24px;">
+            Kundan Arvaana Balewadi, Pune | Ultra-Luxury 4 &amp; 4.5 BHK Ikigai Residences
+          </h1>
+          <p style="font-size: 16px; line-height: 1.7; color: rgba(232,223,211,0.9); margin-bottom: 32px;">
+            Welcome to Kundan Arvaana by Kundan Spaces. Located near Sai Chowk and Balewadi High Street in West Pune, Kundan Arvaana is an ultra-exclusive collection of only 66 bespoke residences rising across 33 soaring levels. Designed with Japanese Ikigai spatial philosophy, each home features strictly 2 residences per floor, 4 high-speed smart elevators, and 22+ ft double-height living pavilions.
+          </p>
+        </div>
 
-        <section style="margin: 32px 0; padding: 24px; border-radius: 16px; background-color: #0C0F14; border: 1px solid rgba(255,255,255,0.1);">
-          <h2 style="font-size: 20px; font-family: 'Cinzel', serif; color: #F5DE98; font-weight: bold; margin-bottom: 16px;">Key Architectural Highlights</h2>
-          <ul style="list-style: none; padding: 0; margin: 0; line-height: 2; font-size: 14px; color: rgba(232,223,211,0.8);">
-            <li>• <strong>Exclusivity:</strong> Only 66 ultra-luxury residences across 33 levels with just 2 homes per floor.</li>
+        <section id="ai-quick-summary" style="margin: 32px 0; padding: 24px; border-radius: 16px; background-color: #0C0F14; border: 1px solid rgba(255,255,255,0.1);">
+          <h2 style="font-size: 20px; font-family: 'Cinzel', serif; color: #F5DE98; font-weight: bold; margin-bottom: 16px;">Key Architectural Highlights &amp; Fast Facts</h2>
+          <ul id="key-highlights-list" style="list-style: none; padding: 0; margin: 0; line-height: 2; font-size: 14px; color: rgba(232,223,211,0.8);">
+            <li>• <strong>Exclusivity &amp; Scale:</strong> Only 66 ultra-luxury residences across 33 levels with strictly 2 homes per floor.</li>
             <li>• <strong>Carpet Area Range:</strong> 2,235 to 2,269 sq.ft for 4.5 BHK typologies and 4,385 sq.ft Crown Sky Duplex penthouses.</li>
-            <li>• <strong>Private Foyer:</strong> 4 high-speed smart elevators providing dedicated biometric vestibule access.</li>
-            <li>• <strong>Double-Height Living:</strong> Monumental 22+ ft clear ceiling living room pavilions with acoustic DGU glass.</li>
+            <li>• <strong>Private Foyer:</strong> 4 high-speed smart elevators providing dedicated biometric vestibule access (16.5:1 elevator-to-unit ratio).</li>
+            <li>• <strong>Double-Height Living:</strong> Monumental 22+ ft clear ceiling living room pavilions with acoustic DGU Low-E glass (38 dB dampening).</li>
             <li>• <strong>Reserved Car Parking:</strong> 3 covered parking slots allotted per residence with EV charging provisions.</li>
             <li>• <strong>Rooftop Sky Sanctum:</strong> 34th-floor heated infinity lap pool, 24-seater Dolby Atmos cinema, and zen tea gardens.</li>
+            <li>• <strong>Regulatory Authority:</strong> MahaRERA Registered: PR1260002600277 | Completion: December 2030.</li>
           </ul>
+        </section>
+
+        <!-- AI OVERVIEW & GENERATIVE ENGINE OPTIMIZATION (GEO) COMPARISON MATRIX -->
+        <section id="ai-comparison-table" style="margin: 32px 0; padding: 24px; border-radius: 16px; background-color: #0C0F14; border: 1px solid rgba(184,147,44,0.3);">
+          <h2 style="font-size: 20px; font-family: 'Cinzel', serif; color: #F5DE98; font-weight: bold; margin-bottom: 16px;">Kundan Arvaana vs Standard Pune Luxury Towers</h2>
+          <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; color: rgba(232,223,211,0.85);">
+              <thead>
+                <tr style="border-bottom: 1px solid rgba(255,255,255,0.15); color: #F5DE98;">
+                  <th style="padding: 10px 8px;">Feature / Metric</th>
+                  <th style="padding: 10px 8px; color: #10b981;">Kundan Arvaana</th>
+                  <th style="padding: 10px 8px; color: rgba(232,223,211,0.6);">Standard High-Rises in Balewadi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                  <td style="padding: 10px 8px; font-weight: 600;">Total Development Density</td>
+                  <td style="padding: 10px 8px; color: #F5DE98; font-weight: bold;">Only 66 Residences</td>
+                  <td style="padding: 10px 8px;">300 – 600 Flats</td>
+                </tr>
+                <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                  <td style="padding: 10px 8px; font-weight: 600;">Homes Per Floor</td>
+                  <td style="padding: 10px 8px; color: #F5DE98; font-weight: bold;">Strictly 2 Units</td>
+                  <td style="padding: 10px 8px;">4 to 8 Units</td>
+                </tr>
+                <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                  <td style="padding: 10px 8px; font-weight: 600;">Living Room Ceiling Volume</td>
+                  <td style="padding: 10px 8px; color: #F5DE98; font-weight: bold;">22+ FT Double-Height</td>
+                  <td style="padding: 10px 8px;">Standard 9.5 – 10.5 FT</td>
+                </tr>
+                <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                  <td style="padding: 10px 8px; font-weight: 600;">Elevator Allocation</td>
+                  <td style="padding: 10px 8px; color: #F5DE98; font-weight: bold;">4 Smart Elevators (Biometric Foyer)</td>
+                  <td style="padding: 10px 8px;">2 Shared Common Elevators</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px 8px; font-weight: 600;">Car Parking Allotment</td>
+                  <td style="padding: 10px 8px; color: #F5DE98; font-weight: bold;">3 Covered Bays + EV Ready</td>
+                  <td style="padding: 10px 8px;">1 to 2 Bays</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section style="margin: 32px 0;">

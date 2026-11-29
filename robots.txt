@@ -79,7 +79,7 @@ Allow: /
 Allow: /assets/
 
 # ------------------------------------------------------------------------------
-# 6. AI SEARCH ENGINES & ANSWER RETRIEVAL BOTS (PERPLEXITY, CHATGPT, GEMINI, CLAUDE)
+# 6. AI SEARCH ENGINES & ANSWER RETRIEVAL BOTS (CHATGPT, PERPLEXITY, GEMINI, CLAUDE)
 # ------------------------------------------------------------------------------
 User-agent: GPTBot
 User-agent: ChatGPT-User
@@ -90,9 +90,17 @@ User-agent: anthropic-ai
 User-agent: Applebot-Extended
 User-agent: Cohere-ai
 User-agent: Omgilibot
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: YouBot
+User-agent: Diffbot
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
+Allow: /ai-context.json
+Allow: /knowledge-graph.json
+Allow: /feed.xml
+Allow: /rss.xml
 Allow: /assets/
 Allow: /kundan-arvaana-*
 
