@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- ==================================================================== -->
+  <!-- KUNDAN ARVAANA: MASTER SITEMAP INDEX (https://kundanarvaana.in)      -->
+  <!-- ==================================================================== -->
+  <sitemap>
+    <loc>https://kundanarvaana.in/sitemap.xml</loc>
+    <lastmod>2026-11-29T18:00:00+05:30</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://kundanarvaana.in/sitemap-images.xml</loc>
+    <lastmod>2026-11-29T18:00:00+05:30</lastmod>
+  </sitemap>
+</sitemapindex>

@@ -465,6 +465,48 @@ routes.forEach(route => {
   customHtml = customHtml.replace(/<link rel="alternate" hreflang="x-default" href=".*?" \/>/s, `<link rel="alternate" hreflang="x-default" href="${canonicalUrl}" />`);
   customHtml = customHtml.replace(/<meta property="og:url" content=".*?" \/>/s, `<meta property="og:url" content="${canonicalUrl}" />`);
 
+  // Inject Route-Specific BreadcrumbList & WebPage JSON-LD
+  const breadcrumbName = route.title.split('|')[0].trim();
+  const routeStructuredData = `
+    <!-- Route Breadcrumb & WebPage Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kundanarvaana.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "${breadcrumbName.replace(/"/g, '\\"')}",
+          "item": "${canonicalUrl}"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "${canonicalUrl}#webpage",
+      "url": "${canonicalUrl}",
+      "name": "${route.title.replace(/"/g, '\\"')}",
+      "description": "${route.desc.replace(/"/g, '\\"')}",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://kundanarvaana.in/#website"
+      },
+      "inLanguage": "en-IN"
+    }
+    </script>
+  </head>`;
+  customHtml = customHtml.replace('</head>', routeStructuredData);
+
   // INJECT RICH SEMANTIC CRAWLABLE HTML INTO #root
   const renderedBody = `
     <div id="root">
@@ -500,15 +542,18 @@ routes.forEach(route => {
     fs.mkdirSync(targetDistDir, { recursive: true });
   }
   fs.writeFileSync(path.join(targetDistDir, 'index.html'), customHtml, 'utf-8');
+  // Also write flat .html file for direct zero-redirect matching on Cloudflare Pages
+  fs.writeFileSync(path.join(distDir, `${route.path}.html`), customHtml, 'utf-8');
 
-  // Target directory in root for zero-config CDNs
+  // Target directory in root for zero-config CDNs & GitHub Pages
   const targetRootDir = path.resolve(route.path);
   if (!fs.existsSync(targetRootDir)) {
     fs.mkdirSync(targetRootDir, { recursive: true });
   }
   fs.writeFileSync(path.join(targetRootDir, 'index.html'), customHtml, 'utf-8');
+  fs.writeFileSync(path.resolve(`${route.path}.html`), customHtml, 'utf-8');
 
-  console.log(`✓ Pre-rendered static SEO route with rich content: /${route.path}`);
+  console.log(`✓ Pre-rendered static SEO route (dual format: directory + flat): /${route.path}`);
 });
 
 console.log("All static SEO routes successfully hardened with full semantic pre-rendering.");

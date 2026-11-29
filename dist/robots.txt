@@ -79,7 +79,25 @@ Allow: /
 Allow: /assets/
 
 # ------------------------------------------------------------------------------
-# 6. DIGITAL FORTRESS BLOCKLIST: AGGRESSIVE SCRAPERS & PROBE BOTS
+# 6. AI SEARCH ENGINES & ANSWER RETRIEVAL BOTS (PERPLEXITY, CHATGPT, GEMINI, CLAUDE)
+# ------------------------------------------------------------------------------
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Applebot-Extended
+User-agent: Cohere-ai
+User-agent: Omgilibot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /assets/
+Allow: /kundan-arvaana-*
+
+# ------------------------------------------------------------------------------
+# 7. DIGITAL FORTRESS BLOCKLIST: AGGRESSIVE SCRAPERS & PROBE BOTS
 # ------------------------------------------------------------------------------
 User-agent: SemrushBot
 User-agent: SemrushBot-SA
@@ -92,13 +110,11 @@ User-agent: Bytespider
 User-agent: ZoominfoBot
 User-agent: BLEXBot
 User-agent: MegaIndex.ru
-User-agent: SeznamBot
-User-agent: Sogou web spider
 User-agent: CCBot
 Disallow: /
 
 # ------------------------------------------------------------------------------
-# 7. DEFAULT CRAWLER DIRECTIVE
+# 8. DEFAULT CRAWLER DIRECTIVE
 # ------------------------------------------------------------------------------
 User-agent: *
 Allow: /
@@ -111,7 +127,10 @@ Disallow: /.git
 Disallow: /node_modules
 
 # ------------------------------------------------------------------------------
-# SITEMAPS & CANONICAL CUSTOM DOMAIN HOST
+# MULTI-SITEMAP INDEX & CANONICAL HOST (RFC 9309)
 # ------------------------------------------------------------------------------
 Sitemap: https://kundanarvaana.in/sitemap.xml
-Host: https://kundanarvaana.in
+Sitemap: https://kundanarvaana.in/sitemap-index.xml
+Sitemap: https://kundanarvaana.in/sitemap-images.xml
+Sitemap: https://kundanarvaana.in/feed.xml
+Host: kundanarvaana.in
