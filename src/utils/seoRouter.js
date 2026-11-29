@@ -128,6 +128,10 @@ export function navigateToRoute(route, pushState = true) {
     if (route.pageTitle) {
       document.title = route.pageTitle;
     }
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    if (canonicalEl) {
+      canonicalEl.setAttribute('href', 'https://kundanarvaana.in/');
+    }
     return;
   }
 
@@ -151,6 +155,10 @@ export function navigateToRoute(route, pushState = true) {
 
   if (route.pageTitle) {
     document.title = route.pageTitle;
+  }
+  const canonicalEl = document.querySelector('link[rel="canonical"]');
+  if (canonicalEl) {
+    canonicalEl.setAttribute('href', `https://kundanarvaana.in/${route.path}`);
   }
 }
 

@@ -4,18 +4,17 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <!-- ==================================================================== -->
-  <!-- OFFICIAL CUSTOM DOMAIN: https://kundanarvaana.in (PRIMARY PRODUCTION) -->
+  <!-- 100% CANONICAL PRODUCTION SITEMAP FOR https://kundanarvaana.in        -->
   <!-- ==================================================================== -->
 
   <!-- 1. Home Page: Root Apex Domain -->
   <url>
     <loc>https://kundanarvaana.in/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.kundanarvaana.in/" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/hero/kundan-arvaana-hero.webp</image:loc>
       <image:title>Kundan Arvaana 33-Storey Ikigai Landmark Elevation in Balewadi, Pune</image:title>
@@ -33,10 +32,11 @@
   <!-- 2. Baner-Balewadi Real Estate Market Intelligence -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-baner-balewadi-real-estate-market</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.98</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-baner-balewadi-real-estate-market" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-baner-balewadi-real-estate-market" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/hero/kundan-arvaana-hero.webp</image:loc>
       <image:title>Baner Balewadi Pune Real Estate Market Intelligence & Appreciation Trends</image:title>
@@ -48,10 +48,11 @@
   <!-- 3. Residences & Floor Plans (4 & 4.5 BHK & Sky Duplex) -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-4bhk-residences-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.97</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-4bhk-residences-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-4bhk-residences-balewadi" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/plans/floorplan-type-01-full.webp</image:loc>
       <image:title>Kundan Arvaana 4.5 BHK Type 01 Architectural CAD Floor Plan</image:title>
@@ -81,10 +82,11 @@
   <!-- 4. Price & Cost Sheet Calculator -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-price-cost-sheet-pune</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.96</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-price-cost-sheet-pune" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-price-cost-sheet-pune" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/brochure/schedule-type-01.webp</image:loc>
       <image:title>Kundan Arvaana Type 01 Schedule & Carpet Area Specification</image:title>
@@ -96,10 +98,11 @@
   <!-- 5. Tower Specifications -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-tower-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.93</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-tower-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-tower-balewadi" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/plans/elevation-architectural-monochrome.webp</image:loc>
       <image:title>Kundan Arvaana Architectural Section & Elevation Blueprint</image:title>
@@ -111,10 +114,11 @@
   <!-- 6. Master Plan & CAD Blueprints -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-master-plan-floor-plans</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-master-plan-floor-plans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-master-plan-floor-plans" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/plans/master-site-plan-aerial.webp</image:loc>
       <image:title>Kundan Arvaana Master Site Layout Plan</image:title>
@@ -132,10 +136,11 @@
   <!-- 7. Sky Amenities Level 34 -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-sky-amenities-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.91</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-sky-amenities-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-sky-amenities-balewadi" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/plans/amenities-level-34-plan.webp</image:loc>
       <image:title>Kundan Arvaana Level 34 Sky Amenities Architectural Blueprint</image:title>
@@ -153,10 +158,11 @@
   <!-- 8. Prime Location & Connectivity -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-baner-balewadi-location</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-baner-balewadi-location" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-baner-balewadi-location" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/hero/kundan-arvaana-hero.webp</image:loc>
       <image:title>Kundan Arvaana Strategic Location near Sai Chowk, Balewadi</image:title>
@@ -168,10 +174,11 @@
   <!-- 9. Architectural Visuals Gallery -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-gallery-elevation-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-gallery-elevation-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-gallery-elevation-balewadi" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/hero/kundan-arvaana-hero.webp</image:loc>
       <image:title>Kundan Arvaana 33-Storey Elevation Architectural Gallery</image:title>
@@ -183,80 +190,16 @@
   <!-- 10. MahaRERA PR1260002600277 & FAQ -->
   <url>
     <loc>https://kundanarvaana.in/kundan-arvaana-maharera-faq-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://kundanarvaana.in/kundan-arvaana-maharera-faq-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kundanarvaana.in/kundan-arvaana-maharera-faq-balewadi" />
     <image:image>
       <image:loc>https://kundanarvaana.in/assets/hero/kundan-arvaana-hero.webp</image:loc>
       <image:title>MahaRERA Registration PR1260002600277 Compliance Certificate</image:title>
       <image:caption>Government of Maharashtra Real Estate Regulatory Authority compliance verification for Kundan Arvaana Balewadi.</image:caption>
       <image:geo_location>Balewadi, Pune, Maharashtra</image:geo_location>
     </image:image>
-  </url>
-
-  <!-- ==================================================================== -->
-  <!-- CLOUDFLARE PAGES EDGE MIRROR (https://kundanarvaana.pages.dev) -->
-  <!-- ==================================================================== -->
-
-  <url>
-    <loc>https://kundanarvaana.pages.dev/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-baner-balewadi-real-estate-market</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-4bhk-residences-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-price-cost-sheet-pune</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-tower-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-master-plan-floor-plans</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-sky-amenities-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-baner-balewadi-location</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-gallery-elevation-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://kundanarvaana.pages.dev/kundan-arvaana-maharera-faq-balewadi</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
   </url>
 </urlset>

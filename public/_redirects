@@ -1,2 +1,9 @@
+# Canonical Domain Normalization (Permanent 301 to apex https://kundanarvaana.in)
+https://www.kundanarvaana.in/* https://kundanarvaana.in/:splat 301!
+http://www.kundanarvaana.in/* https://kundanarvaana.in/:splat 301!
+http://kundanarvaana.in/* https://kundanarvaana.in/:splat 301!
+https://kundanarvaana.pages.dev/* https://kundanarvaana.in/:splat 301!
+http://kundanarvaana.pages.dev/* https://kundanarvaana.in/:splat 301!
+
 # Cloudflare Pages SPA rewrite rule
 /* /index.html 200

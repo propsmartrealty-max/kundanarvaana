@@ -114,6 +114,4 @@ Disallow: /node_modules
 # SITEMAPS & CANONICAL CUSTOM DOMAIN HOST
 # ------------------------------------------------------------------------------
 Sitemap: https://kundanarvaana.in/sitemap.xml
-Sitemap: https://www.kundanarvaana.in/sitemap.xml
-Sitemap: https://kundanarvaana.pages.dev/sitemap.xml
 Host: https://kundanarvaana.in
